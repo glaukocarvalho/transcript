@@ -1,0 +1,27 @@
+faster-whisper
+streamlit
+ffmpeg-python
+
+# YouTube
+yt-dlp
+
+# API REST
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Export formats
+python-docx
+fpdf2
+
+# Watch folder
+watchdog
+
+# Real-time mic
+sounddevice
+
+# Diarization (optional - heavy, installs torch)
+# Uncomment to enable speaker diarization:
+# pyannote.audio
+# torch
+# torchaudio
